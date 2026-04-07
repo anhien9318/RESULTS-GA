@@ -12,7 +12,7 @@ type StudentResult = {
 
 const passedNames = [
   "Ngoc Minh",
-  "Hoàng Hà",
+  "Diệp Linh",
   "Rén",
   "Cơm nắm muối vừng",
   "Phương Anh",
@@ -20,20 +20,19 @@ const passedNames = [
   "Nhật Hạ",
   "Đào Qui Tâm",
   "Thiên Azuma",
-  "Hạ Hạ",
+  "Tú Anh Nguyễn",
   "Đậu nành phép thuật",
   "Trần Vũ Lan Anh",
-  "Hui Hui",
+  "Phúc An",
   "Bảo Châu",
   "Mê Mụi",
   "MH",
   "Nguyen Peachy",
   "Trinh Đặng",
   "Quần Đính Đá của Hứa Vỹ Kiện",
-  "ninh huyên",
+  "Ninh Huyên",
   "Tận cùng thế giới",
   "Thuy",
-  "Hương Giang",
   "Hồ Ngọc Quỳnh Như",
   "Kim Ly Lee"
 ];
