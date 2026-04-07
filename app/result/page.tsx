@@ -34,6 +34,8 @@ const passedNames = [
   "Tận cùng thế giới",
   "Thuy",
   "Hương Giang",
+  "Hồ Ngọc Quỳnh Như",
+  "Kim Ly Lee"
 ];
 
 const results: StudentResult[] = passedNames.map((name) => ({
